@@ -1,0 +1,19 @@
+{
+  "name": "mines-predictor",
+  "version": "1.0.0",
+  "description": "Mines Predictor for 1WIN game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["mines", "predictor", "game", "vercel"],
+  "author": "Mines Predictor",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "node-fetch": "^2.6.7"
+  }
+}
